@@ -1,0 +1,53 @@
+Basico de Python
+
+Linguagem Interpretada
+phyton - retorna a versão
+import this - IMprime o manifesto do Phyton
+
+Dois tipos de arquivo:
+.py - executavel, pode ser reproduzida em outros ambientes
+.ipynb - execução interativa
+
+
+pip install Jupyter - Plataforma para desenvolvimento python
+
+pip gerenciador de pacotes do python
+
+pypi.org - Site com as bibliotecas do python
+ex: pip install dash=2.18.0
+
+pip freeze - O pip freeze lista todos os pacotes Python instalados no ambiente atual e suas versões exatas.
+pip show dash - mostra as informaçoes da bibliotecas
+
+Criar ambiente virtual - modulo nativo do python
+VEnv - Virtual Enviroment
+
+python -m venv .venv - Criar um moduvoi do venv chamado .venv
+.\.venv\Scripts\activate - Habilitar o Ambiente Virtual
+se eu der um pip list ele so vai mostrar as bibliotecas "pip" e "setuptools" que estao no nosso ambiente virtual
+
+pip freeze > requirements.txt - jogas no arquivo requirements.txt as versoes exatas das bibliotecas que estamos usando no projeto
+
+pip install -r .\requirements.txt - vai pegar o conteudo do requirements e vai instalar de maneira recursiva
+
+----------------
+
+Git e GitHub
+
+estando na pasta que quer gerar repositorio
+git init
+
+working directory -> staging area -> localrepository -> remote repository
+        |                 |                 |                  |
+     git add ->           |                 |                  |		
+        |                 |                 |                  |
+        |             git commit ->         |                  |		
+        |                 |                 |                  |		
+        |                 |             git push ->            |		
+        |                 |                 |                  |				
+		|                 |            <- git pull             |		
+        |                 |                 |                  |				
+        |        <- git checkout            |                  |						
+		
+git add arquivo
+git add .  (adiciona todos)
